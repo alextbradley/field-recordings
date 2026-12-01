@@ -283,5 +283,15 @@
     "date": "2026-11-08",
     "file": "audio/epping.mp3",
     "master": "masters/20261108T143629-epping.webm"
+  },
+  {
+    "id": "deveraux-beach",
+    "title": "Deveraux beach",
+    "author": "Alex",
+    "lat": 34.409462,
+    "lng": -119.872434,
+    "date": "2026-11-30",
+    "file": "audio/deveraux-beach.mp3",
+    "master": "masters/20261130T155631-deveraux-beach.webm"
   }
 ]
