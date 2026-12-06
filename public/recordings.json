@@ -303,5 +303,15 @@
     "date": "2026-12-01",
     "file": "audio/forgs.mp3",
     "master": "masters/20261202T013541-forgs.webm"
+  },
+  {
+    "id": "amtrak",
+    "title": "Amtrak",
+    "author": "Alex",
+    "lat": 35.40221,
+    "lng": -120.605204,
+    "date": "2026-12-05",
+    "file": "audio/amtrak.mp3",
+    "master": "masters/20261206T010251-amtrak.webm"
   }
 ]
