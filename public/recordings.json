@@ -313,5 +313,15 @@
     "date": "2026-12-05",
     "file": "audio/amtrak.mp3",
     "master": "masters/20261206T010251-amtrak.webm"
+  },
+  {
+    "id": "moscone-waterfall",
+    "title": "Moscone waterfall",
+    "author": "Alex",
+    "lat": 37.784926,
+    "lng": -122.402893,
+    "date": "2026-12-09",
+    "file": "audio/moscone-waterfall.mp3",
+    "master": "masters/20261209T202446-moscone-waterfall.webm"
   }
 ]
