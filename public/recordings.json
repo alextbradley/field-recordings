@@ -323,5 +323,26 @@
     "date": "2026-12-09",
     "file": "audio/moscone-waterfall.mp3",
     "master": "masters/20261209T202446-moscone-waterfall.webm"
+  },
+  {
+    "id": "recording-14-dec-2026-at-19-21",
+    "title": "Recording 14 Dec 2026 at 19:21",
+    "author": "Rowan",
+    "lat": 54.579388,
+    "lng": -2.48684,
+    "date": "2026-12-14",
+    "file": "audio/recording-14-dec-2026-at-19-21.mp3",
+    "notes": "Machu purring and also Pascale talking",
+    "master": "masters/20261214T192249-recording-14-dec-2026-at-19-21.webm"
+  },
+  {
+    "id": "ski-chalet",
+    "title": "ski chalet",
+    "author": "Alex",
+    "lat": 37.642142,
+    "lng": -119.031316,
+    "date": "2026-12-14",
+    "file": "audio/ski-chalet.mp3",
+    "master": "masters/20261214T192755-ski-chalet.webm"
   }
 ]
