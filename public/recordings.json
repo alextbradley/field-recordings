@@ -344,5 +344,15 @@
     "date": "2026-12-14",
     "file": "audio/ski-chalet.mp3",
     "master": "masters/20261214T192755-ski-chalet.webm"
+  },
+  {
+    "id": "layover",
+    "title": "Layover",
+    "author": "Alex",
+    "lat": 41.974033,
+    "lng": -87.897521,
+    "date": "2026-12-19",
+    "file": "audio/layover.mp3",
+    "master": "masters/20261220T014912-layover.webm"
   }
 ]
