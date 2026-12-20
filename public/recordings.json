@@ -354,5 +354,15 @@
     "date": "2026-12-19",
     "file": "audio/layover.mp3",
     "master": "masters/20261220T014912-layover.webm"
+  },
+  {
+    "id": "mooooooogles",
+    "title": "Mooooooogles",
+    "author": "Alex",
+    "lat": 51.270347,
+    "lng": -2.197107,
+    "date": "2026-12-20",
+    "file": "audio/mooooooogles.mp3",
+    "master": "masters/20261220T203038-mooooooogles.webm"
   }
 ]
