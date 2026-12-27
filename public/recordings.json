@@ -374,5 +374,14 @@
     "date": "2026-12-21",
     "file": "audio/whoppers.mp3",
     "master": "masters/20261221T143749-whoppers.webm"
+  },
+  {
+    "id": "train-station-bams",
+    "title": "Train station bams",
+    "lat": 51.266506,
+    "lng": -2.199556,
+    "date": "2026-12-27",
+    "file": "audio/train-station-bams.mp3",
+    "master": "masters/20261227T093436-train-station-bams.webm"
   }
 ]
