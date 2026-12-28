@@ -383,5 +383,14 @@
     "date": "2026-12-27",
     "file": "audio/train-station-bams.mp3",
     "master": "masters/20261227T093436-train-station-bams.webm"
+  },
+  {
+    "id": "kitties",
+    "title": "Kitties",
+    "lat": 56.157453,
+    "lng": -5.584396,
+    "date": "2026-12-28",
+    "file": "audio/kitties.mp3",
+    "master": "masters/20261228T125917-kitties.webm"
   }
 ]
